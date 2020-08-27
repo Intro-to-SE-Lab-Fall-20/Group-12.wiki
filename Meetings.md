@@ -1,2 +1,4 @@
-### August 20th  4:45pm - 5:30pm ###
-The group met briefly to discuss the specifics of the project.
+### August 20th  4:30pm ###
+The group met briefly to discuss the specifics of the project. The basics of the repo were set up. Hunter was also selected as the group leader for the project.
+
+### August 27th 4:30pm ### 
