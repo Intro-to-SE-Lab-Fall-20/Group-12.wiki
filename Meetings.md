@@ -3,3 +3,6 @@ The group met briefly to discuss the specifics of the project. The basics of the
 
 ### August 27th @ 4:30pm ###
 The README file was created and filled out. The group created the User Stories wiki page to be added onto later. We also began working on our SRS to be turned in at the end of Sprint 1.
+
+### August 31st @ 1:00pm ### 
+We met briefly to work on more sections of the SRS. The group began finalizing Sections 1.3 through 3.2. We decided to meet again September 2nd to continue out progress, as well as check back in on some questions the group had for the professor.
