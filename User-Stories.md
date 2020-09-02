@@ -15,7 +15,7 @@ The user will visit the login page, correctly enter their information that they 
 
 ***
 
-### User Story 3: Send/Receive Emails ### 
+### User Story 3: Send Emails ### 
 ### Priority: High ###
 The primary function of MemeMail is to allow communication between users. Each user's account should be able to effectively send emails to MemeMail and other email services.
 
@@ -29,7 +29,7 @@ The user will then click the send email button in order to deliver the composed 
 
 ***
 
-### User Story 4: Search ### 
+### User Story 4: Receive Emails ### 
 ### Priority: High ###
 The user will also have to be able to receive emails sent to their address.
 
@@ -38,7 +38,7 @@ No action will be required from the user in order to receive their emails. Unrea
 
 ***
 
-### User Story 5: Search ### 
+### User Story 5: Search Emails ### 
 ### Priority: Medium ###
 One useful functionality that MemeMail users enjoy is the ability to search through emails in their inbox. While this is a handy feature of our service, it is not a pressing issue that must be implemented.
 
