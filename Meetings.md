@@ -9,3 +9,6 @@ We met briefly to work on more sections of the SRS. The group began finalizing S
 
 ### September 2nd @ 1:00pm ### 
 The group met to go over the rubric to ensure that we would be meeting the requirements for the first sprint deadline. We talked about details regarding the SRS, README file, and User Stories.
+
+### September 3rd @ 4:00pm ### 
+The group met shortly to ensure that all of our deliverables were satisfactory to everyone in the group. The group leader then submitted the SRS document, as well as finalized our README file and user stories.
