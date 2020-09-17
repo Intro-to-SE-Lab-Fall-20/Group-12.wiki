@@ -13,5 +13,8 @@ The group met to go over the rubric to ensure that we would be meeting the requi
 ### September 3rd @ 4:00pm ### 
 The group met shortly to ensure that all of our deliverables were satisfactory to everyone in the group. The group leader then submitted the SRS document, as well as finalized our README file and user stories.
 
-### Spetember 16th @ 3:30pm ### 
+### September 16th @ 3:30pm ### 
 Everyone met to walk through the rubric for Sprint 2. We agreed to meet the next day after the lab once some questions were answered regarding our interface.
+
+### September 17th @ 4:30pm ### 
+The group met to discuss what API to use after getting questions answers from the TA. We agreed to meet again early next week in order to get started on the Google API side of the project.
