@@ -18,3 +18,6 @@ Everyone met to walk through the rubric for Sprint 2. We agreed to meet the next
 
 ### September 17th @ 4:30pm ### 
 The group met to discuss what API to use after getting questions answers from the TA. We agreed to meet again early next week in order to get started on the Google API side of the project.
+
+### September 22nd @ 4pm ### 
+We discussed the initial stages of creating our API as well as setting up the server in Angular. Hunter walked everyone through the various functionalities of Node.js, as well as discussed the various responsibilities of the group members during the remainder of Sprint 2. The group agreed to meet again tomorrow in order to work through a majority of the Sprint before the lab.
