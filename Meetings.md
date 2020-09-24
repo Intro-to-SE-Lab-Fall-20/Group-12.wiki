@@ -21,3 +21,6 @@ The group met to discuss what API to use after getting questions answers from th
 
 ### September 22nd @ 4pm ### 
 We discussed the initial stages of creating our API as well as setting up the server in Angular. Hunter walked everyone through the various functionalities of Node.js, as well as discussed the various responsibilities of the group members during the remainder of Sprint 2. The group agreed to meet again tomorrow in order to work through a majority of the Sprint before the lab.
+
+### September 24th @ 5pm ### 
+After meeting in lab, the group gathered to work through the front end and back end of the API. We discussed what sections would be assigned to respective group members, as well as who would be checking off on the commits.
