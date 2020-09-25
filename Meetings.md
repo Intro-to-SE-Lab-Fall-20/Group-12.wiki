@@ -24,3 +24,6 @@ We discussed the initial stages of creating our API as well as setting up the se
 
 ### September 24th @ 5pm ### 
 After meeting in lab, the group gathered to work through the front end and back end of the API. We discussed what sections would be assigned to respective group members, as well as who would be checking off on the commits.
+
+### September 25th @ 5pm ### 
+The group met to finalize the swap to ejs from Angular. This swap was headed by our group leader and was supported by the group in the meeting. We worked together to convert to ejs mainly by deleting the web client and adding Mongoose.
