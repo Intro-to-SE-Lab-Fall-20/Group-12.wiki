@@ -27,3 +27,6 @@ After meeting in lab, the group gathered to work through the front end and back 
 
 ### September 25th @ 5pm ### 
 The group met to finalize the swap to ejs from Angular. This swap was headed by our group leader and was supported by the group in the meeting. We worked together to convert to ejs mainly by deleting the web client and adding Mongoose.
+
+### October 8th @ 4:30pm ### 
+We met to work through the Software Testing Plan. The group split up our responsibilities and roles for the rest of the project. The group met to discuss our plan in terms of what needs to be implemented for the rest of the email server.
