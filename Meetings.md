@@ -30,3 +30,6 @@ The group met to finalize the swap to ejs from Angular. This swap was headed by 
 
 ### October 8th @ 4:30pm ### 
 We met to work through the Software Testing Plan. The group split up our responsibilities and roles for the rest of the project. The group met to discuss our plan in terms of what needs to be implemented for the rest of the email server.
+
+### October 20th @ 3pm ### 
+The group outlined the plan for the demo that was due 10/22. The responsibilities of programming the features was split up between the group members. We also talked about the presentation topic, what the format of the presentation as well.
