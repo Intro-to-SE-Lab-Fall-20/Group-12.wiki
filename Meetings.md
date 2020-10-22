@@ -33,3 +33,6 @@ We met to work through the Software Testing Plan. The group split up our respons
 
 ### October 20th @ 3pm ### 
 The group outlined the plan for the demo that was due 10/22. The responsibilities of programming the features was split up between the group members. We also talked about the presentation topic, what the format of the presentation as well.
+
+### October 22nd @ 2pm ###
+We met to finalize what needed to be done for the lab demo that afternoon. We met after the lab to finish up Sprint 3 and plan for Sprint 4.
