@@ -36,3 +36,9 @@ The group outlined the plan for the demo that was due 10/22. The responsibilitie
 
 ### October 22nd @ 2pm ###
 We met to finalize what needed to be done for the lab demo that afternoon. We met after the lab to finish up Sprint 3 and plan for Sprint 4.
+
+### October 26th @ 4:45pm ### 
+We decided to meet to talk about the new requirements that were given to us for Sprint 4. The addition of the notes application threw a slight wrench in the plan, but the group divided up the work in order to accomplish it by next week.
+
+### November 4th @ 5:30pm ### 
+The group met to strategize for the presentation the next day. We also put the finishing touches on the project for the demo in the lab the next day as well. The group members also brainstormed regarding the demo of Nessus for the presentation tomorrow.
